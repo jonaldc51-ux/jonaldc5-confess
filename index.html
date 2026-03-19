@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PARA SAYO KATH💌 </title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+ <audio id="bgm" src="riskitall.mp3" loop preload="auto"></audio>
+</body>
+  <!-- Floating petals background -->
+  <div class="petals-bg" id="petals"></div>
+
+  <!-- Intro screen -->
+  <div class="intro" id="intro">
+    <div class="intro-content">
+      <div class="heart-pulse">💗</div>
+      <h1>Hello kath<br/>open mo😅 </h1>
+      <p>Click mo mga picture sana basahin yung mga letter🤭🌸</p>
+      <button class="start-btn" onclick="startApp()">Dito mo I click 🌷</button>
+    </div>
+  </div>
+
+  <!-- Main App -->
+  <div class="app hidden" id="app">
+    <div class="page-title">
+      <span class="title-tag">✨ For You Kath ✨</span>
+      <h2>My Little Confession</h2>
+    </div>
+
+    <div class="photo-grid">
+
+      <!-- Photo 1 -->
+      <div class="photo-card" id="card1" onclick="openLetter(1)">
+        <div class="photo-wrap">
+          <img src="one.jpg" alt="cute photo 1"/>
+          <div class="overlay">
+            <span class="click-hint">💌 Click me!</span>
+          </div>
+          <div class="card-num">01</div>
+        </div>
+        <p class="photo-label">CLICK THIS FIRST KATH :)🌱</p>
+      </div>
+
+      <!-- Photo 2 -->
+      <div class="photo-card" id="card2" onclick="openLetter(2)">
+        <div class="photo-wrap">
+          <img src="two.jpg" alt="cute photo 2"/>
+          <div class="overlay">
+            <span class="click-hint">💌 Click me!</span>
+          </div>
+          <div class="card-num">02</div>
+        </div>
+        <p class="photo-label">CLICK THIS SECOND KATH 🦋</p>
+      </div>
+
+      <!-- Photo 3 -->
+      <div class="photo-card" id="card3" onclick="openLetter(3)">
+        <div class="photo-wrap">
+          <img src="three.jpg" alt="cute photo 3"/>
+          <div class="overlay">
+            <span class="click-hint">💌 Click me!</span>
+          </div>
+          <div class="card-num">03</div>
+        </div>
+        <p class="photo-label">ETO PAKATLO KATH HEHE 🌸</p>
+      </div>
+
+      <!-- Photo 4 -->
+      <div class="photo-card" id="card4" onclick="openLetter(4)">
+        <div class="photo-wrap">
+          <img src="4.jpg" alt="cute photo 4"/>
+          <div class="overlay">
+            <span class="click-hint">💌 Click me!</span>
+          </div>
+          <div class="card-num">04</div>
+        </div>
+        <p class="photo-label">LAST HEHE🌙</p>
+      </div>
+
+    </div>
+
+    <!-- Progress bar -->
+    <div class="progress-wrap">
+      <div class="progress-label">Letters revealed: <span id="count">0</span>/4</div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+  </div>
+
+  <!-- Letter Modal -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeLetterOutside(event)">
+    <div class="letter-box" id="letterBox">
+      <button class="close-btn" onclick="closeLetter()">✕</button>
+      <div class="letter-header">
+        <span class="envelope-icon">💌</span>
+        <span class="letter-num" id="letterNum"></span>
+      </div>
+      <div class="letter-body">
+        <p class="letter-title" id="letterTitle"></p>
+        <div class="letter-text" id="letterText"></div>
+        <div class="letter-sig">With all my heart, 🌸</div>
+      </div>
+      <div class="letter-deco">
+        <span>🌷</span><span>💕</span><span>🌷</span>
+      </div>
+      <button class="next-btn" id="nextBtn" onclick="goNext()">Click mo yung X sa 👆💌</button>
+    </div>
+  </div>
+
+  <!-- Final screen -->
+  <div class="final-screen hidden" id="finalScreen">
+    <div class="final-content">
+      <div class="big-heart">💖</div>
+      <h2>That's everything I wanted to say...</h2>
+      <p class="final-sub">Thank you for reading every word. 🌸<br/>I really, truly mean it all.</p>
+      <div class="final-flowers">🌷🌸🌼🌺🌸🌷</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
